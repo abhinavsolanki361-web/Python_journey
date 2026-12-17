@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Abhinav",
+        "age": 19,
+        "weight": 65.4,
+        "email": "abhinavsolanki360@gmail.com",
+        "phone": "9760402062",
+        "username": "Abhinav1230",
+        "password": "f5c8e84d83571940975a2d46fd933a324e861a19538f75cd2ab51c74596aadd4",
+        "city": "Kasganj",
+        "salt": "e7b57c4f0fa6d4942fb7c0fac1a6dd41"
+    }
+]
